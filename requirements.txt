@@ -1,0 +1,8 @@
+streamlit>=1.50
+xgboost>=3.0
+shap>=0.46
+pandas>=2.1
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+openpyxl>=3.1

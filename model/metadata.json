@@ -1,0 +1,154 @@
+{
+ "kategori_target": [
+  "Rendah",
+  "Sedang",
+  "Tinggi"
+ ],
+ "seed": 42,
+ "hiperparameter": {
+  "n_estimators": 202,
+  "max_depth": 3,
+  "learning_rate": 0.04013664752382317,
+  "subsample": 0.811083650373976,
+  "colsample_bytree": 0.6041273929653568,
+  "reg_alpha": 0.060920878143757656,
+  "reg_lambda": 7.026989995112013
+ },
+ "iterasi_terbaik": 200,
+ "kinerja": {
+  "XGBoost": {
+   "Accuracy": 0.596,
+   "F1-score makro": 0.585,
+   "AUC-ROC makro (OvR)": 0.786
+  },
+  "Baseline (kategori mayoritas)": {
+   "Accuracy": 0.336,
+   "F1-score makro": 0.168,
+   "AUC-ROC makro (OvR)": 0.5
+  }
+ },
+ "per_kategori": {
+  "Rendah": {
+   "Precision": 0.609,
+   "Recall": 0.706,
+   "F1-score": 0.654,
+   "Jumlah": 119.0
+  },
+  "Sedang": {
+   "Precision": 0.5,
+   "Recall": 0.368,
+   "F1-score": 0.424,
+   "Jumlah": 117.0
+  },
+  "Tinggi": {
+   "Precision": 0.646,
+   "Recall": 0.712,
+   "F1-score": 0.677,
+   "Jumlah": 118.0
+  },
+  "Rata-rata makro": {
+   "Precision": 0.585,
+   "Recall": 0.595,
+   "F1-score": 0.585,
+   "Jumlah": 354.0
+  }
+ },
+ "auc_kategori": {
+  "Rendah": 0.837,
+  "Sedang": 0.674,
+  "Tinggi": 0.846
+ },
+ "confusion_matrix": [
+  [
+   84,
+   23,
+   12
+  ],
+  [
+   40,
+   43,
+   34
+  ],
+  [
+   14,
+   20,
+   84
+  ]
+ ],
+ "kinerja_per_jalur": [
+  {
+   "Jalur": "Afirmasi",
+   "n": 69,
+   "Accuracy": 0.565,
+   "F1-score makro": 0.464
+  },
+  {
+   "Jalur": "Perpindahan/Mutasi",
+   "n": 1,
+   "Accuracy": 1.0,
+   "F1-score makro": 1.0
+  },
+  {
+   "Jalur": "Prestasi",
+   "n": 86,
+   "Accuracy": 0.698,
+   "F1-score makro": 0.619
+  },
+  {
+   "Jalur": "Zonasi/Domisili",
+   "n": 198,
+   "Accuracy": 0.561,
+   "F1-score makro": 0.555
+  }
+ ],
+ "shap_per_variabel": {
+  "Rata_Rapor_SMP": {
+   "Rendah": 0.3100999891757965,
+   "Sedang": 0.16619999706745148,
+   "Tinggi": 0.42419999837875366,
+   "Rata-rata 3 kategori": 0.3001999855041504
+  },
+  "Deviasi_Nilai_Sekolah": {
+   "Rendah": 0.3779999911785126,
+   "Sedang": 0.08169999718666077,
+   "Tinggi": 0.3118000030517578,
+   "Rata-rata 3 kategori": 0.257099986076355
+  },
+  "Jenis_Kelamin": {
+   "Rendah": 0.4406000077724457,
+   "Sedang": 0.15649999678134918,
+   "Tinggi": 0.1535000056028366,
+   "Rata-rata 3 kategori": 0.2502000033855438
+  },
+  "Jalur_Penerimaan": {
+   "Rendah": 0.10209999978542328,
+   "Sedang": 0.07180000096559525,
+   "Tinggi": 0.11089999973773956,
+   "Rata-rata 3 kategori": 0.0949999988079071
+  },
+  "Asal_Sekolah": {
+   "Rendah": 0.09589999914169312,
+   "Sedang": 0.03929999843239784,
+   "Tinggi": 0.13050000369548798,
+   "Rata-rata 3 kategori": 0.08860000222921371
+  },
+  "Pekerjaan_Ayah": {
+   "Rendah": 0.049400001764297485,
+   "Sedang": 0.050200000405311584,
+   "Tinggi": 0.05779999867081642,
+   "Rata-rata 3 kategori": 0.05249999836087227
+  },
+  "Usia": {
+   "Rendah": 0.05270000174641609,
+   "Sedang": 0.019500000402331352,
+   "Tinggi": 0.030700000002980232,
+   "Rata-rata 3 kategori": 0.034299999475479126
+  },
+  "Pekerjaan_Ibu": {
+   "Rendah": 0.025699999183416367,
+   "Sedang": 0.025100000202655792,
+   "Tinggi": 0.03420000150799751,
+   "Rata-rata 3 kategori": 0.0284000001847744
+  }
+ }
+}
